@@ -79,8 +79,7 @@ export function Header() {
       </div>
 
       <nav ref={navRef} className="flex gap-8 pt-6">
-        <NavItem to="/">Home</NavItem>
-        <NavItem to="/contato">Contato</NavItem>
+        <NavItem to="/">Contato</NavItem>
       </nav>
     </header>
   );
